@@ -1,2 +1,2 @@
 # FashionLad
-O tema central é ajudar pessoas que amam e querem entrar no mundo da moda por meio da rede social, onde pessoas de diversos lugares ajudam outras incentivando-a a criar looks criativos. Que pessoas que desenham roupa possam levar esse grande talento para frente.
+O tema central do projeto é ajudar pessoas que desejam entrar no mundo da moda por meio de uma rede social colaborativa. Nela, pessoas de diferentes lugares podem compartilhar ideias, trocar experiências e incentivar a criação de looks criativos. O objetivo é valorizar talentos, especialmente de quem gosta de desenhar roupas, ajudando esses criadores a desenvolverem e divulgarem suas habilidades no universo da moda.
